@@ -1,0 +1,17 @@
+[
+  {
+    "participantId": "participant1",
+    "sport": "swim",
+    "seconds": 150
+  },
+  {
+    "participantId": "participant1",
+    "sport": "run",
+    "seconds": 105
+  },
+  {
+    "participantId": "participant2",
+    "sport": "swim",
+    "seconds": 195
+  }
+]
